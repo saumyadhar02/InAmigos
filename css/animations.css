@@ -1,0 +1,228 @@
+/* ============================================================
+   INAMIGOS FOUNDATION - Animations Stylesheet
+   ============================================================ */
+
+/* === HEARTBEAT (Preloader) === */
+@keyframes heartbeat {
+    0%, 100% { transform: rotate(45deg) scale(1); }
+    25% { transform: rotate(45deg) scale(1.1); }
+    50% { transform: rotate(45deg) scale(1); }
+    75% { transform: rotate(45deg) scale(1.1); }
+}
+
+/* === FLOAT (Logo Icon) === */
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+}
+
+/* === SCROLL WHEEL === */
+@keyframes scrollWheel {
+    0% { opacity: 1; transform: translateX(-50%) translateY(0); }
+    100% { opacity: 0; transform: translateX(-50%) translateY(12px); }
+}
+
+/* === FADE IN UP === */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* === FADE IN LEFT === */
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* === FADE IN RIGHT === */
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* === FADE IN SCALE === */
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* === COUNTER UP === */
+@keyframes countUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* === SMOOTH APPEAR === */
+@keyframes smoothAppear {
+    from {
+        opacity: 0;
+        clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+    }
+    to {
+        opacity: 1;
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+}
+
+/* === RIPPLE EFFECT === */
+@keyframes ripple {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+/* === PULSE (for donate button) === */
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(255, 107, 53, 0.4);
+    }
+    50% {
+        box-shadow: 0 0 0 10px rgba(255, 107, 53, 0);
+    }
+}
+
+/* === SHAKE (for form validation) === */
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    10%, 30%, 50%, 70%, 90% { transform: translateX(-4px); }
+    20%, 40%, 60%, 80% { transform: translateX(4px); }
+}
+
+/* === GLOW === */
+@keyframes glow {
+    0%, 100% { box-shadow: 0 0 5px rgba(255, 107, 53, 0.3); }
+    50% { box-shadow: 0 0 20px rgba(255, 107, 53, 0.6); }
+}
+
+/* === PROGRESS BAR === */
+@keyframes progressBar {
+    from { width: 0; }
+}
+
+/* === SPINNER === */
+@keyframes spinner {
+    to { transform: rotate(360deg); }
+}
+
+/* === APPLY ANIMATIONS WITH AOS-LIKE DATA ATTRIBUTES === */
+
+/* Base hidden state for elements with data-aos */
+[data-aos] {
+    opacity: 0;
+    transition-property: opacity, transform;
+    transition-duration: 0.8s;
+    transition-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* AOS animation types */
+[data-aos="fade-up"] {
+    transform: translateY(40px);
+}
+
+[data-aos="fade-down"] {
+    transform: translateY(-40px);
+}
+
+[data-aos="fade-right"] {
+    transform: translateX(-40px);
+}
+
+[data-aos="fade-left"] {
+    transform: translateX(40px);
+}
+
+[data-aos="zoom-in"] {
+    transform: scale(0.85);
+}
+
+[data-aos="zoom-out"] {
+    transform: scale(1.15);
+}
+
+[data-aos="flip-left"] {
+    transform: perspective(2500px) rotateY(-100deg);
+}
+
+[data-aos="flip-right"] {
+    transform: perspective(2500px) rotateY(100deg);
+}
+
+/* Animated state */
+[data-aos].aos-animate {
+    opacity: 1;
+    transform: translateY(0) translateX(0) scale(1) rotateY(0);
+}
+
+/* AOS delay classes */
+[data-aos][data-aos-delay="50"] { transition-delay: 0.05s; }
+[data-aos][data-aos-delay="100"] { transition-delay: 0.1s; }
+[data-aos][data-aos-delay="150"] { transition-delay: 0.15s; }
+[data-aos][data-aos-delay="200"] { transition-delay: 0.2s; }
+[data-aos][data-aos-delay="250"] { transition-delay: 0.25s; }
+[data-aos][data-aos-delay="300"] { transition-delay: 0.3s; }
+[data-aos][data-aos-delay="350"] { transition-delay: 0.35s; }
+[data-aos][data-aos-delay="400"] { transition-delay: 0.4s; }
+[data-aos][data-aos-delay="450"] { transition-delay: 0.45s; }
+[data-aos][data-aos-delay="500"] { transition-delay: 0.5s; }
+[data-aos][data-aos-delay="550"] { transition-delay: 0.55s; }
+[data-aos][data-aos-delay="600"] { transition-delay: 0.6s; }
+[data-aos][data-aos-delay="650"] { transition-delay: 0.65s; }
+[data-aos][data-aos-delay="700"] { transition-delay: 0.7s; }
+[data-aos][data-aos-delay="750"] { transition-delay: 0.75s; }
+[data-aos][data-aos-delay="800"] { transition-delay: 0.8s; }
+
+/* AOS duration classes */
+[data-aos][data-aos-duration="400"] { transition-duration: 0.4s; }
+[data-aos][data-aos-duration="600"] { transition-duration: 0.6s; }
+[data-aos][data-aos-duration="800"] { transition-duration: 0.8s; }
+[data-aos][data-aos-duration="1000"] { transition-duration: 1s; }
+[data-aos][data-aos-duration="1200"] { transition-duration: 1.2s; }
+[data-aos][data-aos-duration="1500"] { transition-duration: 1.5s; }
+
+/* === RESPONSIVE ANIMATIONS === */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    [data-aos] {
+        opacity: 1;
+        transform: none !important;
+    }
+}
+
+/* === PARALLAX LIKE EFFECTS === */
+@media (min-width: 1024px) {
+    .parallax-slow {
+        transition: transform 0.1s ease-out;
+    }
+}
